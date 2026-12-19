@@ -1,0 +1,6 @@
+Question 12: Recover Binary Search Tree
+Topic: Binary Search Tree
+
+Input: n followed by n integers in level-order; use -1 for NULL. Output: recovered tree in level-order (trailing NULLs omitted).
+
+Reference examples and constraints are reproduced in the supplied assignment PDF. This folder contains a standalone C implementation using the input format stated above.

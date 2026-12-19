@@ -1,0 +1,6 @@
+Question 15: Longest Continuous Subarray Within Limit
+Topic: Deque / Sliding Window
+
+Input: n, n integers, then limit. Output: longest valid subarray length.
+
+Reference examples and constraints are reproduced in the supplied assignment PDF. This folder contains a standalone C implementation using the input format stated above.

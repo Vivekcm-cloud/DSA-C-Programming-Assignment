@@ -1,0 +1,6 @@
+Question 13: Binary Tree Level Order Traversal
+Topic: Binary Tree
+
+Input: n followed by n integers in level-order; use -1 for NULL. Output: nodes grouped by level.
+
+Reference examples and constraints are reproduced in the supplied assignment PDF. This folder contains a standalone C implementation using the input format stated above.

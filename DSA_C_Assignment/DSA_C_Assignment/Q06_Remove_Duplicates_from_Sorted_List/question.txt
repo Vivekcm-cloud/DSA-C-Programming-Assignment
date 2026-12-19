@@ -1,0 +1,6 @@
+Question 7: Remove Duplicates from Sorted List
+Topic: Linked List
+
+Source document labels this as Question 7. Input: n followed by n sorted values. Output: unique values.
+
+Reference examples and constraints are reproduced in the supplied assignment PDF. This folder contains a standalone C implementation using the input format stated above.

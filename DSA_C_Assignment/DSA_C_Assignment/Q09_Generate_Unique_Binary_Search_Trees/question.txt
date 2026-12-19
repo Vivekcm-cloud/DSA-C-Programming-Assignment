@@ -1,0 +1,6 @@
+Question 9: Generate Unique Binary Search Trees
+Topic: Binary Search Tree
+
+Input: n. Output: count of generated unique BSTs (the assignment asks to return all trees; this standalone C version counts and prints each tree in preorder with # for NULL).
+
+Reference examples and constraints are reproduced in the supplied assignment PDF. This folder contains a standalone C implementation using the input format stated above.

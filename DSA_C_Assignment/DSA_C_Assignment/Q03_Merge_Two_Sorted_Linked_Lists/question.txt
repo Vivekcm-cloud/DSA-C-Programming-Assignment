@@ -1,0 +1,6 @@
+Question 3: Merge Two Sorted Linked Lists
+Topic: Linked List
+
+Input: n, n sorted values, m, m sorted values. Output: merged sorted list.
+
+Reference examples and constraints are reproduced in the supplied assignment PDF. This folder contains a standalone C implementation using the input format stated above.

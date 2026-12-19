@@ -1,0 +1,6 @@
+Question 8 (unique BST count): Unique Binary Search Trees Count
+Topic: Dynamic Programming
+
+Source document repeats Question 8. Input: n. Output: number of structurally unique BSTs.
+
+Reference examples and constraints are reproduced in the supplied assignment PDF. This folder contains a standalone C implementation using the input format stated above.

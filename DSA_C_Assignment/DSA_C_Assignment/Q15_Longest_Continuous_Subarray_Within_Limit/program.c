@@ -1,0 +1,2 @@
+#include <stdio.h>
+int main(){int n,a[100005],maxq[100005],minq[100005],mh=0,mt=0,nh=0,nt=0,left=0,best=0;long long limit;scanf("%d",&n);for(int i=0;i<n;i++)scanf("%d",&a[i]);scanf("%lld",&limit);for(int right=0;right<n;right++){while(mh<mt&&a[maxq[mt-1]]<a[right])mt--;maxq[mt++]=right;while(nh<nt&&a[minq[nt-1]]>a[right])nt--;minq[nt++]=right;while((long long)a[maxq[mh]]-a[minq[nh]]>limit){if(maxq[mh]==left)mh++;if(minq[nh]==left)nh++;left++;}if(right-left+1>best)best=right-left+1;}printf("%d\n",best);return 0;}

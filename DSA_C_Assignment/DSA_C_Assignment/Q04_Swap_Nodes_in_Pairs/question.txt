@@ -1,0 +1,6 @@
+Question 4: Swap Nodes in Pairs
+Topic: Linked List
+
+Input: n followed by n list values. Output: values after swapping adjacent nodes.
+
+Reference examples and constraints are reproduced in the supplied assignment PDF. This folder contains a standalone C implementation using the input format stated above.

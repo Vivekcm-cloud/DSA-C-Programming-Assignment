@@ -1,0 +1,6 @@
+Question 6: Rotate List Right by K
+Topic: Linked List
+
+Source document labels this as Question 6. Input: n, n list values, then k. Output: rotated list.
+
+Reference examples and constraints are reproduced in the supplied assignment PDF. This folder contains a standalone C implementation using the input format stated above.

@@ -1,0 +1,7 @@
+Submission checklist
+- Question: Merge Two Sorted Linked Lists
+- Source file: program.c
+- Sample input: input.txt
+- Sample output: output.txt
+- Compiler: GCC (C11)
+- Sample compile/run: PASS

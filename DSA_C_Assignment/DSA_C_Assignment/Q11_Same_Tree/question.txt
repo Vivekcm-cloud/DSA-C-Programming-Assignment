@@ -1,0 +1,6 @@
+Question 11: Same Tree
+Topic: Binary Tree
+
+Input: n1 and level-order values for tree 1, then n2 and values for tree 2; use -1 for NULL. Output: true or false.
+
+Reference examples and constraints are reproduced in the supplied assignment PDF. This folder contains a standalone C implementation using the input format stated above.

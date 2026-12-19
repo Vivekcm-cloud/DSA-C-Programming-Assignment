@@ -1,0 +1,6 @@
+Question 8 (inorder): Binary Tree Inorder Traversal
+Topic: Binary Tree
+
+Source document labels this as Question 8. Input: n followed by n integers in level-order; use -1 for NULL. Output: inorder sequence.
+
+Reference examples and constraints are reproduced in the supplied assignment PDF. This folder contains a standalone C implementation using the input format stated above.

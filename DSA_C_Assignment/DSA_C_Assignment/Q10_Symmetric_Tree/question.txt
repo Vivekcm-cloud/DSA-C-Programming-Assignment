@@ -1,0 +1,6 @@
+Question 10: Symmetric Tree
+Topic: Binary Tree
+
+Input: n followed by n integers in level-order; use -1 for NULL. Output: true or false.
+
+Reference examples and constraints are reproduced in the supplied assignment PDF. This folder contains a standalone C implementation using the input format stated above.
